@@ -27,3 +27,6 @@ __MACOSX/
 Thumbs.db
 
 /report/
+
+/figures/changeformer_levir_architecture/
+/scripts/draw_changeformer_architecture.py
