@@ -1,0 +1,59 @@
+{
+  "seed": 2026,
+  "device": "cuda",
+  "model": {
+    "name": "changeformer_v6",
+    "repo": "ChangeFormer",
+    "embed_dim": 256,
+    "n_class": 2
+  },
+  "data": {
+    "root": "data/S2Looking",
+    "patch_size": 256,
+    "num_workers": 0,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "positive_crop_probability": 0.5,
+    "min_change_fraction": 0.001,
+    "positive_crop_attempts": 10
+  },
+  "loss": {
+    "name": "ce_dice",
+    "class_weights": [
+      1.0,
+      2.0
+    ],
+    "ce_weight": 1.0,
+    "dice_weight": 1.0,
+    "smooth": 1.0
+  },
+  "train": {
+    "run_dir": "results/changeformer_precision_ce2_seed2026",
+    "epochs": 100,
+    "batch_size": 1,
+    "accumulation_steps": 1,
+    "amp": true,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "max_updates": null,
+    "pretrained": "ChangeFormer/checkpoints/ChangeFormer_LEVIR/best_ckpt.pt",
+    "pretrained_source": "Local user-supplied LEVIR V6 artifact; adjacent upstream log/README identify intended LEVIR use. Original binary download origin is unverified; SHA256 is captured at loading.",
+    "allow_partial_pretrained": false
+  },
+  "eval": {
+    "split": "val",
+    "checkpoint": "results/changeformer_precision_ce2_seed2026/best.pt",
+    "output_dir": "results/changeformer_precision_ce2_val",
+    "limit": null,
+    "save_limit": 8
+  }
+}

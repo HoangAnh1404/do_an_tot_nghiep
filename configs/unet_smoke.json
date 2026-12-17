@@ -1,0 +1,9 @@
+{
+  "device": "cpu",
+  "data": {"train_limit": 2, "val_limit": 1},
+  "model": {"name": "unet_ef", "n_class": 2, "base_channels": 32},
+  "train": {"run_dir": "results/smoke_unet_cpu", "epochs": 2,
+            "max_updates": 2, "amp": false},
+  "eval": {"checkpoint": "results/smoke_unet_cpu/best.pt", "limit": 1,
+           "output_dir": "results/smoke_unet_evaluation", "save_limit": 1}
+}

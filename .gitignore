@@ -1,0 +1,27 @@
+# Datasets and generated outputs
+/data/
+/results/
+/demo/
+/ChangeFormer/checkpoints/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local configuration
+.env
+.env.*
+.vscode/
+
+# System metadata
+.DS_Store
+__MACOSX/
+Thumbs.db

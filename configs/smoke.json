@@ -1,0 +1,7 @@
+{
+  "device": "cpu",
+  "data": {"train_limit": 10, "val_limit": 1},
+  "train": {"run_dir": "results/smoke_changeformer_cpu", "epochs": 3, "max_updates": 10, "amp": false},
+  "eval": {"checkpoint": "results/smoke_changeformer_cpu/best.pt", "limit": 1,
+           "output_dir": "results/smoke_evaluation", "save_limit": 1}
+}

@@ -1,0 +1,69 @@
+{
+  "seed": 2026,
+  "device": "cuda",
+  "cpu_threads": 2,
+  "data": {
+    "root": "data/LEVIR_CD",
+    "patch_size": 256,
+    "num_workers": 0,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "folders": {
+      "a": "A",
+      "b": "B",
+      "label": "label"
+    },
+    "train_limit": null,
+    "val_limit": null,
+    "kind": "LEVIR-CD",
+    "positive_crop_probability": 0.0,
+    "min_change_fraction": 0.001,
+    "positive_crop_attempts": 10
+  },
+  "model": {
+    "name": "changeformer_v6",
+    "repo": "ChangeFormer",
+    "embed_dim": 256,
+    "n_class": 2,
+    "base_channels": 32
+  },
+  "train": {
+    "run_dir": "results\\changeformer_levir_seed2026_labels_fixed",
+    "epochs": 100,
+    "batch_size": 1,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "accumulation_steps": 1,
+    "amp": true,
+    "scheduler": "cosine",
+    "max_updates": null,
+    "pretrained": null,
+    "pretrained_source": null,
+    "allow_partial_pretrained": false,
+    "min_free_disk_gb": 2.0
+  },
+  "eval": {
+    "split": "val",
+    "checkpoint": "results/changeformer_levir_seed2026/best.pt",
+    "output_dir": "results/changeformer_levir_val",
+    "limit": null,
+    "save_limit": 8,
+    "threshold": 0.5,
+    "threshold_file": null
+  },
+  "loss": {
+    "name": "ce",
+    "class_weights": null,
+    "ce_weight": 1.0,
+    "dice_weight": 1.0,
+    "smooth": 1.0
+  }
+}

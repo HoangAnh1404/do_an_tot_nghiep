@@ -1,0 +1,5 @@
+{
+  "model": {"name": "changeformer_v6", "embed_dim": 256, "n_class": 2},
+  "eval": {"split": "val", "checkpoint": "results/changeformer_s2looking_seed2026/best.pt",
+           "output_dir": "results/changeformer_val", "limit": null, "save_limit": 8}
+}

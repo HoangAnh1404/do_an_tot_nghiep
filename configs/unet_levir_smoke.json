@@ -1,0 +1,17 @@
+{
+  "seed": 2026,
+  "device": "cuda",
+  "model": {"name": "unet_ef", "n_class": 2, "base_channels": 32},
+  "data": {"root": "data/LEVIR_CD", "kind": "LEVIR-CD",
+           "folders": {"a": "A", "b": "B", "label": "label"},
+           "patch_size": 256, "num_workers": 0, "train_limit": 12, "val_limit": 1,
+           "mean": [0.5, 0.5, 0.5], "std": [0.5, 0.5, 0.5]},
+  "loss": {"name": "ce", "class_weights": null},
+  "train": {"run_dir": "results/smoke_unet_levir_20261203", "epochs": 2,
+            "batch_size": 1, "amp": true, "lr": 0.0001, "weight_decay": 0.01,
+            "scheduler": "cosine", "max_updates": 10, "pretrained": null,
+            "min_free_disk_gb": 2.0},
+  "eval": {"split": "val", "checkpoint": "results/smoke_unet_levir_20261203/last.pt",
+           "output_dir": "results/smoke_unet_levir_inference_20261203", "limit": 1,
+           "save_limit": 1}
+}

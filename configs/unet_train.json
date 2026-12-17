@@ -1,0 +1,6 @@
+{
+  "model": {"name": "unet_ef", "n_class": 2, "base_channels": 32},
+  "train": {"run_dir": "results/unet_s2looking_1", "epochs": 20,
+            "batch_size": 2, "amp": true, "pretrained": null},
+  "eval": {"checkpoint": "results/unet_s2looking_1/best.pt", "output_dir": "results/unet_val"}
+}

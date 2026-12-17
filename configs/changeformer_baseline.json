@@ -1,0 +1,9 @@
+{
+  "model": {"name": "changeformer_v6", "embed_dim": 256, "n_class": 2},
+  "data": {"positive_crop_probability": 0.0},
+  "loss": {"name": "ce", "class_weights": null},
+  "train": {"run_dir": "results/changeformer_ablation_baseline_seed2026", "epochs": 100,
+            "batch_size": 1, "amp": true, "lr": 0.0001, "pretrained": null},
+  "eval": {"checkpoint": "results/changeformer_ablation_baseline_seed2026/best.pt",
+           "output_dir": "results/changeformer_ablation_baseline_val"}
+}

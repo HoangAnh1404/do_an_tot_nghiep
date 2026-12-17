@@ -1,0 +1,16 @@
+{
+  "device": "cuda",
+  "model": {"name": "changeformer_v6", "embed_dim": 256, "n_class": 2},
+  "data": {"train_limit": 10, "val_limit": 1, "patch_size": 256,
+           "positive_crop_probability": 0.5, "min_change_fraction": 0.001,
+           "positive_crop_attempts": 10},
+  "loss": {"name": "ce_dice", "class_weights": [1.0, 4.0],
+           "ce_weight": 1.0, "dice_weight": 1.0, "smooth": 1.0},
+  "train": {"run_dir": "results/smoke_improved_cuda_20261117", "epochs": 2,
+            "batch_size": 1, "amp": true, "max_updates": 10,
+            "pretrained": "ChangeFormer/checkpoints/ChangeFormer_LEVIR/best_ckpt.pt",
+            "pretrained_source": "Local LEVIR V6 artifact; original binary download origin unverified; SHA256 captured in load report.",
+            "allow_partial_pretrained": false},
+  "eval": {"checkpoint": "results/smoke_improved_cuda_20261117/best.pt", "limit": 1,
+           "output_dir": "results/smoke_improved_val_preview_20261117", "save_limit": 1}
+}

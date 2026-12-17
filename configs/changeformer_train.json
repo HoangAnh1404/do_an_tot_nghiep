@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "device": "cuda",
+  "data": {"root": "data/S2Looking", "patch_size": 256, "num_workers": 0,
+           "mean": [0.5, 0.5, 0.5], "std": [0.5, 0.5, 0.5]},
+  "model": {"name": "changeformer_v6", "repo": "ChangeFormer", "embed_dim": 256, "n_class": 2},
+  "train": {"run_dir": "results/changeformer_s2looking_4", "epochs": 100,
+            "batch_size": 1, "accumulation_steps": 1, "amp": true,
+            "lr": 0.0001, "weight_decay": 0.01, "scheduler": "cosine",
+            "pretrained": null, "pretrained_source": null, "max_updates": null},
+  "eval": {"checkpoint": "results/changeformer_s2looking_4/best.pt"}
+}

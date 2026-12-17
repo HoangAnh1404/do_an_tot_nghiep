@@ -1,0 +1,12 @@
+{
+  "model": {"name": "changeformer_v6", "embed_dim": 256, "n_class": 2},
+  "data": {"positive_crop_probability": 0.0},
+  "loss": {"name": "ce", "class_weights": null},
+  "train": {"run_dir": "results/changeformer_pretrained_seed2026", "epochs": 100,
+            "batch_size": 1, "amp": true, "lr": 0.0001,
+            "pretrained": "ChangeFormer/checkpoints/ChangeFormer_LEVIR/best_ckpt.pt",
+            "pretrained_source": "Local user-supplied LEVIR V6 artifact; adjacent upstream log/README identify intended LEVIR use. Original binary download origin is unverified; SHA256 is captured at loading.",
+            "allow_partial_pretrained": false},
+  "eval": {"checkpoint": "results/changeformer_pretrained_seed2026/best.pt",
+           "output_dir": "results/changeformer_pretrained_val"}
+}

@@ -1,0 +1,54 @@
+{
+  "seed": 2026,
+  "device": "cuda",
+  "model": {
+    "name": "changeformer_v6",
+    "repo": "ChangeFormer",
+    "embed_dim": 256,
+    "n_class": 2
+  },
+  "data": {
+    "root": "data/LEVIR_CD",
+    "kind": "LEVIR-CD",
+    "folders": {
+      "a": "A",
+      "b": "B",
+      "label": "label"
+    },
+    "patch_size": 256,
+    "num_workers": 0,
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "positive_crop_probability": 0.0
+  },
+  "loss": {
+    "name": "ce",
+    "class_weights": null
+  },
+  "train": {
+    "run_dir": "results/changeformer_levir_memorysafe_seed2026",
+    "epochs": 100,
+    "batch_size": 1,
+    "accumulation_steps": 1,
+    "amp": true,
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "scheduler": "cosine",
+    "pretrained": null,
+    "min_free_disk_gb": 2.0
+  },
+  "eval": {
+    "split": "val",
+    "checkpoint": "results/changeformer_levir_memorysafe_seed2026/best.pt",
+    "output_dir": "results/changeformer_levir_memorysafe_seed2026/evaluation_val",
+    "save_limit": 8
+  }
+}

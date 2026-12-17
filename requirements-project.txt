@@ -1,0 +1,7 @@
+# Supplemental packages observed in the existing Python 3.8 environment.
+# Preserve the separately installed torch 1.10.1 / CUDA 11.3 / torchvision 0.11.2.
+numpy==1.23.5
+Pillow==9.5.0
+scipy==1.10.1
+timm==0.4.12
+einops==0.3.2

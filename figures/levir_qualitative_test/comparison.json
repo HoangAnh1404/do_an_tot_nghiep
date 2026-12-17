@@ -1,0 +1,207 @@
+{
+  "split": "test",
+  "data_root": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD",
+  "selection": "Caller-selected IDs; qualitative illustration, not full-split metrics",
+  "technical_preview": false,
+  "torch_model_loaded": false,
+  "roi_coordinate_order": "x,y,width,height in original pixels",
+  "mask_interpolation": "nearest",
+  "files": {
+    "comparison": {
+      "png": "D:\\Code\\do_an_tot_nghiep\\figures\\levir_qualitative_test\\comparison.png",
+      "svg": "D:\\Code\\do_an_tot_nghiep\\figures\\levir_qualitative_test\\comparison.svg",
+      "pdf": "D:\\Code\\do_an_tot_nghiep\\figures\\levir_qualitative_test\\comparison.pdf"
+    },
+    "errors": {
+      "png": "D:\\Code\\do_an_tot_nghiep\\figures\\levir_qualitative_test\\comparison_errors.png",
+      "svg": "D:\\Code\\do_an_tot_nghiep\\figures\\levir_qualitative_test\\comparison_errors.svg",
+      "pdf": "D:\\Code\\do_an_tot_nghiep\\figures\\levir_qualitative_test\\comparison_errors.pdf"
+    }
+  },
+  "models": [
+    {
+      "model": "changeformer_v6",
+      "evaluation_directory": "D:\\Code\\do_an_tot_nghiep\\results\\changeformer_levir_labels_fixed_test",
+      "evaluation_scope": "full_split",
+      "checkpoint_sha256": "19d8353c7b8009120e192d67942c8b8126acd252f0b4e204039b9a638b4f7847",
+      "decision_threshold": 0.5,
+      "inference_precision": "amp_with_fp32_retry",
+      "preprocessing": {
+        "patch_size": 256,
+        "mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "std": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "model": "fcn_resnet50_ef",
+      "evaluation_directory": "D:\\Code\\do_an_tot_nghiep\\results\\fcn_resnet50_levir_test",
+      "evaluation_scope": "full_split",
+      "checkpoint_sha256": "6eb6192a22e1b7a2ed0f91a5bc481247c739da8cbef4435f280f2b31ddabbefd",
+      "decision_threshold": 0.5,
+      "inference_precision": "amp_with_fp32_retry",
+      "preprocessing": {
+        "patch_size": 256,
+        "mean": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "std": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "rows": [
+    {
+      "pair_id": "test_1",
+      "roi": null,
+      "original_shape": [
+        1024,
+        1024
+      ],
+      "sources": [
+        {
+          "role": "before",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\A\\test_1.png",
+          "sha256": "0b42012ec2f384fdffe7c9e3ef7c7a5bec77cbe57a30a1fc530833667a9b0d46"
+        },
+        {
+          "role": "after",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\B\\test_1.png",
+          "sha256": "489850790cb52b59fc84b3d1f06cf365f9ceac890257e23c7ae646bae98e12ec"
+        },
+        {
+          "role": "ground_truth",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\label\\test_1.png",
+          "sha256": "3ab870992923a498f86f9408da8d0651a2a2b69eaea941056651b5b85ba11e55"
+        },
+        {
+          "role": "changeformer",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\changeformer_levir_labels_fixed_test\\predictions\\test_1.png",
+          "sha256": "157554ed8201cf70c5e67036bb2906e416d6d255c7b8bf8bb12f28667138a6f2"
+        },
+        {
+          "role": "fcn",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\fcn_resnet50_levir_test\\predictions\\test_1.png",
+          "sha256": "681883942df1373f0a860a045efe67d889e72b4d5a82c8175bd73d0e96301a6c"
+        }
+      ]
+    },
+    {
+      "pair_id": "test_10",
+      "roi": null,
+      "original_shape": [
+        1024,
+        1024
+      ],
+      "sources": [
+        {
+          "role": "before",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\A\\test_10.png",
+          "sha256": "8e7eeb22f1849c678ba6a32d986bb3d1eecf32370193ff82469958f51da7e71a"
+        },
+        {
+          "role": "after",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\B\\test_10.png",
+          "sha256": "b57b95cf5d0c5584331e601071bb5218840fb3b560912d06b852b333c5cdc6b6"
+        },
+        {
+          "role": "ground_truth",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\label\\test_10.png",
+          "sha256": "0d6abc94fad1016d95f635f9390511f7332d643e4a9a703013418fc82b14fc7f"
+        },
+        {
+          "role": "changeformer",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\changeformer_levir_labels_fixed_test\\predictions\\test_10.png",
+          "sha256": "010d66d7e1fc907bc85f94dbc57c13c8a475da531ce44b1f6a734aab3fafe1e1"
+        },
+        {
+          "role": "fcn",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\fcn_resnet50_levir_test\\predictions\\test_10.png",
+          "sha256": "827352baf350c6faa95c5eac046b8d3b08da97c56e1a42d09184c76bac5b5fbb"
+        }
+      ]
+    },
+    {
+      "pair_id": "test_100",
+      "roi": null,
+      "original_shape": [
+        1024,
+        1024
+      ],
+      "sources": [
+        {
+          "role": "before",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\A\\test_100.png",
+          "sha256": "520fa12c9b15296268bb3f11e34b49f63c46cfcb35154294e15d6ba8e3ba606e"
+        },
+        {
+          "role": "after",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\B\\test_100.png",
+          "sha256": "41001b3f94a97e39d92ac4c80025573104fdeeeb96892d562d819280332e47ec"
+        },
+        {
+          "role": "ground_truth",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\label\\test_100.png",
+          "sha256": "7acae1bd804673c380ba2c00562b5dd0073114d31fcb023e9eaa21f57f15f89a"
+        },
+        {
+          "role": "changeformer",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\changeformer_levir_labels_fixed_test\\predictions\\test_100.png",
+          "sha256": "18d4f49c1c0c6682d10b5ff9d98b43830cdf3a451c9ddc6b12da449fc047322c"
+        },
+        {
+          "role": "fcn",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\fcn_resnet50_levir_test\\predictions\\test_100.png",
+          "sha256": "8890b6a5fbdc431eb52da73a6d2a0a4acc3d45ccdd51aa044f5af15a3552c701"
+        }
+      ]
+    },
+    {
+      "pair_id": "test_101",
+      "roi": null,
+      "original_shape": [
+        1024,
+        1024
+      ],
+      "sources": [
+        {
+          "role": "before",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\A\\test_101.png",
+          "sha256": "7de4511a37abfb8cb65e108e2183ce5d6e81a558a91aa278cb39b228fc87deec"
+        },
+        {
+          "role": "after",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\B\\test_101.png",
+          "sha256": "8ea058d3c02481428aee5f20917b4fd5bd00cb90deaa704231b44cf312fab1e5"
+        },
+        {
+          "role": "ground_truth",
+          "path": "D:\\Code\\do_an_tot_nghiep\\data\\LEVIR_CD\\test\\label\\test_101.png",
+          "sha256": "38af8e9231e9bfa329ad29e5dbc5342401d52404a448c3c731934187fc89585f"
+        },
+        {
+          "role": "changeformer",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\changeformer_levir_labels_fixed_test\\predictions\\test_101.png",
+          "sha256": "2c4d90f55fe8f998123643e660f77ba878ba56256e6aaf602bb239eaad5875b0"
+        },
+        {
+          "role": "fcn",
+          "path": "D:\\Code\\do_an_tot_nghiep\\results\\fcn_resnet50_levir_test\\predictions\\test_101.png",
+          "sha256": "1434b09ddfd65f0a8b96e26d7980b8463f8350c8f08dbd9e1a3c4b845ad196ce"
+        }
+      ]
+    }
+  ]
+}
