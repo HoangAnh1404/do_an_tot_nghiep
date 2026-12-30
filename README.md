@@ -65,7 +65,7 @@ python -m src.urbanchange train --config configs/changeformer_levir_train.json -
 python -m src.urbanchange train --config configs/fcn_levir_train.json --run-dir results/fcn_levir_run1
 ```
 
-Tiếp tục một lần huấn luyện bị gián đoạn:
+Nếu bị gián đoạn khi train, sử dụng `resume`:
 
 ```powershell
 python -m src.urbanchange train --config configs/changeformer_levir_train.json --run-dir results/changeformer_levir_run1 --resume results/changeformer_levir_run1/last.pt
